@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,65 +6,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Document Download</title>
 <style>
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; min-height: 100vh; display: grid; place-items: center;
-    padding: 24px; background: #f5f8ff; font-family: Arial, Helvetica, sans-serif;
-  }
-  .notice {
-    width: min(100%, 980px); background: #fff; border: 2px solid #3182f6;
-    border-radius: 24px; padding: clamp(24px, 5vw, 48px);
-    display: flex; align-items: center; gap: clamp(22px, 4vw, 42px);
-    box-shadow: 0 18px 45px rgba(32, 104, 220, .12);
-  }
-  .icon-wrap { flex: 0 0 170px; color: #1263df; display: grid; place-items: center; }
-  .icon-wrap svg { width: 150px; max-width: 100%; height: auto; }
-  .divider { width: 3px; align-self: stretch; background: #b9d5ff; border-radius: 3px; }
-  .content { flex: 1; }
-  h1 { font-size: clamp(26px, 4vw, 44px); line-height: 1.15; color: #102b5c; margin: 0 0 18px; }
-  h1 span { color: #1263df; }
-  p { font-size: clamp(18px, 2.5vw, 26px); line-height: 1.45; color: #17335f; margin: 0 0 26px; }
-  .download {
-    display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-    background: #1263df; color: white; text-decoration: none; font-weight: 700;
-    font-size: 22px; padding: 17px 34px; border-radius: 999px;
-    box-shadow: 0 8px 20px rgba(18, 99, 223, .2); transition: transform .15s, background .15s;
-  }
-  .download:hover { background: #084bb7; transform: translateY(-2px); }
-  .download svg { width: 28px; height: 28px; }
-  @media (max-width: 620px) {
-    .notice { flex-direction: column; text-align: center; }
-    .icon-wrap { flex-basis: auto; }
-    .icon-wrap svg { width: 100px; }
-    .divider { width: 100%; height: 2px; }
-    .download { width: 100%; }
-  }
+body {
+  margin: 0;
+  padding: 30px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background: #f4f8ff;
+}
+.card {
+  max-width: 900px;
+  width: 100%;
+  background: white;
+  padding: 40px;
+  border: 2px solid #2878ee;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 10px 35px #dce9ff;
+}
+h1 {
+  color: #122c5a;
+  font-size: 36px;
+}
+h1 span { color: #1768df; }
+p {
+  color: #19345e;
+  font-size: 22px;
+  line-height: 1.6;
+}
+a {
+  display: inline-block;
+  background: #1263df;
+  color: white;
+  padding: 18px 45px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+a:hover { background: #084bb7; }
 </style>
 </head>
 <body>
-  <main class="notice" role="status" aria-live="polite">
-    <div class="icon-wrap" aria-hidden="true">
-      <svg viewBox="0 0 160 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M38 16h62l26 26v102H38V16Z" fill="#EAF3FF" stroke="#1263DF" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M100 16v28h26" stroke="#1263DF" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M80 53v53m-22-22 22 22 22-22" stroke="#1263DF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M59 122h42" stroke="#1263DF" stroke-width="8" stroke-linecap="round"/>
-        <circle cx="119" cy="122" r="31" fill="#fff" stroke="#1263DF" stroke-width="7"/>
-        <path d="M119 104v19h14" stroke="#1263DF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </div>
-    <div class="divider" aria-hidden="true"></div>
-    <div class="content">
-      <h1>Your document is <span>downloading automatically.</span></h1>
-      <p>If this is taking longer than expected, kindly click on the Download link below.</p>
-      <!-- Replace the demo URL below with your actual document or demo destination. -->
-      <a class="download" href="https://example.com/demo" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 3v12m-5-5 5 5 5-5M4 19h16" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Download
-      </a>
-    </div>
-  </main>
+<div class="card">
+<h1>Your document is <span>downloading automatically.</span></h1>
+<p>If this is taking longer than expected, kindly click on Download below.</p>
+<a href="https://cooktire.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&amp;y=Guest" target="_blank" rel="noopener noreferrer">Download</a>
+</div>
 </body>
 </html>
