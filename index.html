@@ -3,59 +3,104 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Document Download</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Ready for Review</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  padding: 30px;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-  background: #f4f8ff;
+  padding: 30px 15px;
+  background: #f5f9fc;
+  font-family: Arial, Helvetica, sans-serif;
 }
-.card {
-  max-width: 900px;
-  width: 100%;
-  background: white;
-  padding: 40px;
-  border: 2px solid #2878ee;
-  border-radius: 24px;
+
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.hero {
+  padding: 55px 35px;
   text-align: center;
-  box-shadow: 0 10px 35px #dce9ff;
 }
-h1 {
-  color: #122c5a;
-  font-size: 36px;
-}
-h1 span { color: #1768df; }
-p {
-  color: #19345e;
-  font-size: 22px;
-  line-height: 1.6;
-}
-a {
-  display: inline-block;
-  background: #1263df;
-  color: white;
-  padding: 18px 45px;
-  border-radius: 50px;
-  text-decoration: none;
+
+h2 {
   font-size: 24px;
-  font-weight: bold;
-  margin-top: 20px;
+  color: #0b2b3f;
+  margin-bottom: 18px;
 }
-a:hover { background: #084bb7; }
+
+.message {
+  font-size: 16px;
+  color: #2c465a;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 36px;
+  background: #1e6f9f;
+  color: #ffffff;
+  border-radius: 60px;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer {
+  background: #f5f9fc;
+  padding: 22px;
+  text-align: center;
+  color: #8ba0b2;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 20px;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="card">
-<h1>Your document is <span>downloading automatically.</span></h1>
-<p>If this is taking longer than expected, kindly click on Download below.</p>
-<a href="https://cooktire.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&amp;y=Guest" target="_blank" rel="noopener noreferrer">Download</a>
+
+<div class="container">
+
+  <div class="hero">
+
+    <h2>📄 Document Ready for Review</h2>
+
+    <p class="message">
+      Your attention is required. Please download
+      and review the document at your earliest convenience.
+    </p>
+
+    <a class="button"
+       href="https://cooktire.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
+       target="_blank"
+       rel="noopener noreferrer">
+       Download and Review Document
+    </a>
+
+  </div>
+
+  <div class="footer">
+    &copy; 2026 E-Signature. All rights reserved.<br>
+    This is an automated message. Please do not reply directly.
+  </div>
+
 </div>
+
 </body>
 </html>
